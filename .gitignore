@@ -1,0 +1,25 @@
+
+# Dependencies
+**/node_modules/
+
+# Playwright temporary results
+**/test-results/
+**/playwright-report/data/
+
+# Generated root Playwright report
+/playwright-report/
+
+# Environment and secrets
+**/.env
+**/.env.*
+
+# Registered user credentials
+**/registeredUser.json
+
+# Temporary Q3 screenshots
+/Q3-Cucumber-BDD/reports/screenshots/
+/Q3-Cucumber-BDD/reports/wishlist-debug.png
+
+# OS files
+.DS_Store
+Thumbs.db

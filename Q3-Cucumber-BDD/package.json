@@ -1,0 +1,36 @@
+
+{
+  "name": "q3-cucumber-bdd",
+  "version": "1.0.0",
+  "description": "Cucumber BDD framework using Playwright, JavaScript and POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:registration": "cucumber-js --tags \"@Registration\"",
+    "test:login": "cucumber-js --tags \"@Login\"",
+    "test:wishlist": "cucumber-js --tags \"@Wishlist\"",
+    "test:email": "cucumber-js --tags \"@EmailFriend\"",
+    "test:parallel": "cucumber-js --parallel 2",
+    "test:account": "cucumber-js --tags \"@Registration or @Login\""
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "automation",
+    "pom"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@cucumber/html-formatter": "^24.4.0",
+    "@playwright/test": "^1.65.1",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "xlsx": "^0.18.5"
+  }
+}
